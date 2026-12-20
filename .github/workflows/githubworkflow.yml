@@ -1,11 +1,12 @@
 name: Github-action-workflow
 on: workflow_dispatch
 jobs:
-  MyFirst workflow job:
+  MyFirst-workflow-job:
     runs-on: ubuntu-latest
     steps:
-      - name: This is first steps
-        run: echo "This is first steps"
+    - name: This is first steps
+      run: echo "This is first steps"
+
         
       
     
